@@ -1,0 +1,26 @@
+# Controle de versão e documentação
+.git
+.gitignore
+README.md
+
+# Arquivos do Docker Compose (não são necessários dentro da imagem da API)
+docker-compose.yml
+.dockerignore
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+
+# Cache e ambientes virtuais Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Editores e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

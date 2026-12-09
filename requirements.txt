@@ -1,0 +1,4 @@
+fastapi == 0.115.6 #Framework da API, define as rotas
+uvicorn == 0.34.0 #servidor web, colocar a API no ar, escuta a porta
+sqlalchemy == 2.0.36 #traduçao entre tabelas relacionais para Objetos python
+psycopg2-binary == 2.9.10 #Comunicaçao entre o python e PostgreSQL
